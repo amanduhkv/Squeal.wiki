@@ -25,9 +25,9 @@
 * Session user can delete businesses from their saved business list.
 
 ## Images
-* A business image can be created by the session user who created the business.
-* A review image can be created by a session user.
-* A business image can be read.
-* A review image can be read.
+* Business images can be created by the session user who created the business.
+* Review images can be created by a session user.
+* Business images can be read.
+* Review images can be read.
 * Business images can be deleted by the session user who created the business.
 * Review images can be deleted by the session user who created the review.
