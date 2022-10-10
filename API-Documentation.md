@@ -19,7 +19,6 @@
   - Headers:
     - Content-Type: application/json
   - Body:
-
     ```json
     {
       "message": "Forbidden",
@@ -32,18 +31,17 @@
 ### Get the Current User
 Returns the information about the current user that is logged in.
 
-* Require Authentication: True
-* Request
-  * Method: GET
-  * URL: /api/session
-  * Body: none
+- Require Authentication: True
+- Request
+  - Method: GET
+  - URL: /api/session
+  - Body: none
 
-* Successful Response
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
     ```json
     {
       "id": 1,
