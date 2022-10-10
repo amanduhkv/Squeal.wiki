@@ -4,4 +4,4 @@
 
 ## [Database Schema]()
 
-## [Feature List](https://github.com/amanduhkv/Yelpers/wiki/Features-List)
+## [Features List](https://github.com/amanduhkv/Yelpers/wiki/Features-List)
