@@ -8,3 +8,6 @@ Schema of the database.
 
 ## [Features List](https://github.com/amanduhkv/Yelpers/wiki/Features-List)
 Details on the app features.
+
+## [Redux Store Shape]()
+Pseudo code for the Redux store state.
