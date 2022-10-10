@@ -1,8 +1,10 @@
 # Welcome to the Yelpers wiki!
 
 ## [API Documentation]()
+API routes used to interact with the database.
 
 ## [Database Schema]()
+Schema of the database.
 
 ## [Features List](https://github.com/amanduhkv/Yelpers/wiki/Features-List)
 Details on the app features.
