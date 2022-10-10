@@ -19,10 +19,10 @@
 * A review can be deleted by the session user who created it.
 
 ## Saved Businesses
-* A saved businesses list can be created by a session user.
+* Session user can create a saved business list.
 * A saved businesses list can be read.
-* A saved businesses list can be updated by the session user who created it.
-* A saved businesses list can be deleted by the session user who created it.
+* Session user can add businesses to their saved business list.
+* Session user can delete businesses from their saved business list.
 
 ## Images
 * A business image can be created by the session user who created the business.
