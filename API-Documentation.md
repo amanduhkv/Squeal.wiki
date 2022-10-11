@@ -245,7 +245,14 @@ Returns all of the businesses created by the current user.
           "phone_number": "123-456-7890",
           "website": "business.url",
           "avg_rating": 4.5,
-          "preview_image": "image.url"
+          "preview_image": "image.url",
+          "Business Images": [
+            {
+               "id": 1,
+               "url": "image.url",
+               "preview": True
+             }
+           ],
           "created_at": "2022-10-10 22:33:44",
           "updated_at": "2022-10-10 22:33:44"
         }
