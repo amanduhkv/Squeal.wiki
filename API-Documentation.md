@@ -386,7 +386,169 @@ Creates and returns a new business.
     }
     ```
 
-## Searches / Filters
+### Add an Image to a Business Based on the Business's id
+Create and return a new image for a business specified by its id.
+
+- Require Authentication: True
+- Require Proper Authorization: Business must belong to the current logged in user.
+- Request
+  - Method: POST
+  - URL: /api/business/<int:business_id>
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "url": "image.url",
+      "preview": true
+    }
+    ```
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "id": 1,
+      "url": "image.url",
+      "preview": true
+    }
+    ```
+- Error Response: Couldn't find a Business with the Specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Business could not be found.",
+      "status_code": 404
+    }
+    ```
+
+### Edit a Business
+Updates and returns an existing business.
+
+- Require Authentication: True
+- Require Proper Authorization: Business must belong to the current logged in user.
+- Request
+  - Method: PUT
+  - URL: /api/businesses/<int:business_id>
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "name": "The JAMB",
+      "address": "86 Task Lane",
+      "city": "Harbor City",
+      "state": "California",
+      "country": "United States of America",
+      "zipcode": "98675",
+      "description": "Jam out with a piece of lamb",
+      "price_range": 4,
+      "phone_number": "123-456-7890",
+      "website": "business.url",
+    }
+    ```
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "id": 1,
+      "owner_id": "1",
+      "name": "The JAMB",
+      "address": "86 Task Lane",
+      "city": "Harbor City",
+      "state": "California",
+      "country": "United States of America",
+      "zipcode": "98675",
+      "description": "Jam out with a piece of lamb",
+      "price_range": 4,
+      "phone_number": "123-456-7890",
+      "website": "business.url",
+      "created_at": "2022-10-10 22:33:44",
+      "updated_at": "2022-10-10 22:33:44"
+    }
+    ```
+- Error Response: Body Validation Error
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message" : "Validation Error",
+      "status_code": 400,
+      "errors": {
+        "id": 1,
+        "owner_id": "1",
+        "name": "The JAMB",
+        "address": "86 Task Lane",
+        "city": "Harbor City",
+        "state": "California",
+        "country": "United States of America",
+        "zipcode": "98675",
+        "description": "Jam out with a piece of lamb",
+        "price_range": 4,
+        "phone_number": "123-456-7890",
+        "website": "business.url",
+        "created_at": "2022-10-10 22:33:44",
+        "updated_at": "2022-10-10 22:33:44"
+        }
+    }
+    ```
+- Error Response: Couldn't find a Business with the Specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Business couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+
+### Delete a Business
+Deletes an existing business.
+
+- Require Authentication: True
+- Require Proper Authorization: Business must belong to the current logged in user.
+- Request
+  - Method: DELETE
+  - URL: /api/businesses/<int:business_id>
+  - Body: None
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+- Error Response: Couldn't find a Business with the Specified id
+  - Status Code: 404
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Business couldn't be found",
+      "statusCode": 404
+    }
+    ```
+
+
+
 
 ## Reviews
 ### Create a Review for a Business based on the Business's id
