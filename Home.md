@@ -1,4 +1,4 @@
-# Welcome to the Yelpers wiki!
+# Welcome to the Squeal wiki!
 
 ## [API Documentation](https://github.com/amanduhkv/Squeal/wiki/API-Documentation)
   API routes used to interact with the database.
