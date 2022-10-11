@@ -550,8 +550,7 @@ Deletes an existing business.
 
 
 
-## Reviews
-### Create a Review for a Business based on the Business's id
+## Review
 ### Get all Reviews of the Current User
 
 Returns all the reviews written by the current user.
@@ -611,14 +610,14 @@ Returns all the reviews written by the current user.
     }
     ```
 
-### Get all Reviews by a business's id
+### Get all Reviews by a Business's id
 
-Returns all the reviews that belong to a business specified by id.
+Returns all the reviews that belong to a Business specified by id.
 
 * Require Authentication: false
 * Request
   * Method: GET
-  * URL: /api/businesss/:businessId/reviews
+  * URL: /api/businesses/:businessId/reviews
   * Body: none
 
 * Successful Response
