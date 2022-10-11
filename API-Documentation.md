@@ -339,6 +339,52 @@ Creates and returns a new business.
       "website": "business.url",
     }
     ```
+- Successful Response
+  - Status Code: 201
+  - Headers: 
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "id": 1,
+      "owner_id": "1",
+      "name": "The JAMB",
+      "address": "86 Task Lane",
+      "city": "Harbor City",
+      "state": "California",
+      "country": "United States of America",
+      "zipcode": "98675",
+      "description": "Jam out with a piece of lamb",
+      "price_range": 4,
+      "phone_number": "123-456-7890",
+      "website": "business.url",
+      "created_at": "2022-10-10 22:33:44",
+      "updated_at": "2022-10-10 22:33:44"
+    }
+    ```
+- Error Response: Body Validation Error
+  - Status Code: 400
+  - Headers: 
+    - Content-Type: application/json
+  - Body: 
+    ```json
+    {
+      "message": "Validation Error",
+      "staus_code": 400,
+      "errors": {
+         "name": "Name of business is required.",
+         "address": "Address is required.",
+         "city": "City is required.",
+         "state": "State is required.",
+         "country": "Country is required.",
+         "zipcode": "Zip code is required.",
+         "description": "Description is required.",
+         "price_range": "Price range is required.",
+         "phone_number": "Business phone number is required.",
+         "website": "Business website is required."
+       }
+    }
+    ```
 
 ## Searches / Filters
 
