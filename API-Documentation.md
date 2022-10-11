@@ -179,7 +179,7 @@ user's information.
 Returns all of the current businesses.
 
 - Require Authentication: False
-- Request 
+- Request
   - Method: GET
   - URL: /api/businesses
   - Body: None
@@ -225,7 +225,7 @@ Returns all of the businesses created by the current user.
 - Successful Response
   - Status Code: 200
   - Headers: Content-Type: application/json
-  - Body: 
+  - Body:
     ```json
     {
       "Businesses": [
@@ -263,15 +263,15 @@ Returns all of the businesses created by the current user.
 Returns the details of a business specified by its id.
 
 - Require Authentication: False
-- Request 
+- Request
   - Method: GET
   - URL: /api/businesses/<int:business_id>
   - Body: None
 -Successful Response
   - Status Code: 200
-  - Headers: 
+  - Headers:
     - Content-Type: application/json
-  - Body: 
+  - Body:
   ```json
   {
     "id": 1,
@@ -305,7 +305,7 @@ Returns the details of a business specified by its id.
   ```
 - Error Response: Couldn't find Business with the Specified id
   - Status Code: 404
-  - Headers: 
+  - Headers:
     - Content-Type: application/json
   - Body:
     ```json
@@ -319,7 +319,7 @@ Returns the details of a business specified by its id.
 Creates and returns a new business.
 
 - Require Authentication: True
-- Request: 
+- Request:
   - Method: POST
   - URL: /api/businesses
   - Headers:
@@ -341,7 +341,7 @@ Creates and returns a new business.
     ```
 - Successful Response
   - Status Code: 201
-  - Headers: 
+  - Headers:
     - Content-Type: application/json
   - Body:
     ```json
@@ -364,9 +364,9 @@ Creates and returns a new business.
     ```
 - Error Response: Body Validation Error
   - Status Code: 400
-  - Headers: 
+  - Headers:
     - Content-Type: application/json
-  - Body: 
+  - Body:
     ```json
     {
       "message": "Validation Error",
@@ -555,7 +555,7 @@ Deletes an existing business.
 
 Returns all the reviews written by the current user.
 
-* Require Authentication: true
+* Require Authentication: True
 * Request
   * Method: GET
   * URL: /api/reviews/current
@@ -572,20 +572,20 @@ Returns all the reviews written by the current user.
       "Reviews": [
         {
           "id": 1,
-          "userId": 1,
-          "businessId": 1,
+          "user_id": 1,
+          "business_id": 1,
           "review": "The best flapjacks I've ever had in my life!",
           "stars": 5,
-          "createdAt": "2021-11-19 20:39:36",
-          "updatedAt": "2021-11-19 20:39:36" ,
+          "created_at": "2021-11-19 20:39:36",
+          "updated_at": "2021-11-19 20:39:36" ,
           "User": {
             "id": 1,
-            "firstName": "John",
-            "lastName": "Smith"
+            "first_name": "John",
+            "last_name": "Smith"
           },
-          "business": {
+          "Business": {
             "id": 1,
-            "ownerId": 1,
+            "owner_id": 1,
             "address": "86 Task Lane",
             "city": "Harbor City",
             "state": "California",
@@ -599,10 +599,10 @@ Returns all the reviews written by the current user.
             "avg_rating": 4.5,
             "preview_image": "image.url",
           },
-          "ReviewImages": [
+          "Review_Images": [
             {
               "id": 1,
-              "url": "image url"
+              "url": "image.url"
             }
           ]
         }
@@ -614,10 +614,10 @@ Returns all the reviews written by the current user.
 
 Returns all the reviews that belong to a Business specified by id.
 
-* Require Authentication: false
+* Require Authentication: False
 * Request
   * Method: GET
-  * URL: /api/businesses/:businessId/reviews
+  * URL: /api/businesses/<int:business_id>/reviews
   * Body: none
 
 * Successful Response
@@ -631,21 +631,21 @@ Returns all the reviews that belong to a Business specified by id.
       "Reviews": [
         {
           "id": 1,
-          "userId": 1,
-          "businessId": 1,
+          "user_id": 1,
+          "business_id": 1,
           "review": "This was an awesome business!",
           "stars": 5,
-          "createdAt": "2021-11-19 20:39:36",
-          "updatedAt": "2021-11-19 20:39:36" ,
+          "created_at": "2021-11-19 20:39:36",
+          "updated_at": "2021-11-19 20:39:36" ,
           "User": {
             "id": 1,
-            "firstName": "John",
-            "lastName": "Smith"
+            "first_name": "John",
+            "last_name": "Smith"
           },
-          "ReviewImages": [
+          "Review_Images": [
             {
               "id": 1,
-              "url": "image url"
+              "url": "image.url"
             }
           ],
         }
@@ -668,10 +668,10 @@ Returns all the reviews that belong to a Business specified by id.
 ### Create a Review by a Business's id
 Create and return a new review for a Business specified by id.
 
-* Require Authentication: true
+* Require Authentication: True
 * Request
   * Method: POST
-  * URL: /api/businesses/:businessId/reviews
+  * URL: /api/businesses/<int:business_id>/reviews
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -692,12 +692,12 @@ Create and return a new review for a Business specified by id.
     ```json
     {
       "id": 1,
-      "userId": 1,
-      "businessId": 1,
+      "user_id": 1,
+      "business_id": 1,
       "review": "I loved the vibe~",
       "stars": 5,
-      "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-19 20:39:36"
+      "created_at": "2021-11-19 20:39:36",
+      "updated_at": "2021-11-19 20:39:36"
     }
     ```
 
@@ -710,7 +710,7 @@ Create and return a new review for a Business specified by id.
     ```json
     {
       "message": "Validation error",
-      "statusCode": 400,
+      "status_code": 400,
       "errors": {
         "review": "Review text is required",
         "stars": "Stars must be an integer from 1 to 5",
@@ -727,7 +727,7 @@ Create and return a new review for a Business specified by id.
     ```json
     {
       "message": "Business couldn't be found",
-      "statusCode": 404
+      "status_code": 404
     }
     ```
 
@@ -740,7 +740,7 @@ Create and return a new review for a Business specified by id.
     ```json
     {
       "message": "User already has a review for this business",
-      "statusCode": 403
+      "status_code": 403
     }
     ```
 
@@ -752,14 +752,14 @@ Create and return a new image for a review specified by id.
 * Require proper authorization: Review must belong to the current user
 * Request
   * Method: POST
-  * URL: /api/reviews/:reviewId/images
+  * URL: /api/reviews/<int:business_id>/images
   * Headers:
     * Content-Type: application/json
   * Body:
 
     ```json
     {
-      "url": "image url"
+      "url": "image.url"
     }
     ```
 
@@ -772,7 +772,7 @@ Create and return a new image for a review specified by id.
     ```json
     {
       "id": 1,
-      "url": "image url"
+      "url": "image.url"
     }
     ```
 
@@ -811,7 +811,7 @@ Update and return an existing review.
 * Require proper authorization: Review must belong to the current user
 * Request
   * Method: PUT
-  * URL: /api/reviews/:reviewId
+  * URL: /api/reviews/<int:review_id>
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -832,12 +832,12 @@ Update and return an existing review.
     ```json
     {
       "id": 1,
-      "userId": 1,
-      "businessId": 1,
+      "user_id": 1,
+      "business_id": 1,
       "review": "I loved the vibe~",
       "stars": 5,
-      "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-20 10:06:40"
+      "created_at": "2021-11-19 20:39:36",
+      "updated_at": "2021-11-20 10:06:40"
     }
     ```
 
@@ -850,7 +850,7 @@ Update and return an existing review.
     ```json
     {
       "message": "Validation error",
-      "statusCode": 400,
+      "status_code": 400,
       "errors": {
         "review": "Review text is required",
         "stars": "Stars must be an integer from 1 to 5",
@@ -867,7 +867,7 @@ Update and return an existing review.
     ```json
     {
       "message": "Review couldn't be found",
-      "statusCode": 404
+      "status_code": 404
     }
     ```
 
@@ -879,7 +879,7 @@ Delete an existing review.
 * Require proper authorization: Review must belong to the current user
 * Request
   * Method: DELETE
-  * URL: /api/reviews/:reviewId
+  * URL: /api/reviews/<int:review_id>
   * Body: none
 
 * Successful Response
@@ -891,7 +891,7 @@ Delete an existing review.
     ```json
     {
       "message": "Successfully deleted",
-      "statusCode": 200
+      "status_code": 200
     }
     ```
 
@@ -904,7 +904,7 @@ Delete an existing review.
     ```json
     {
       "message": "Review couldn't be found",
-      "statusCode": 404
+      "status_code": 404
     }
     ```
 
@@ -918,7 +918,7 @@ Delete an existing image for a Business.
 * Require proper authorization: Business must belong to the current user
 * Request
   * Method: DELETE
-  * URL: /api/business-images/<int:imageId>
+  * URL: /api/business-images/<int:image_id>
   * Body: none
 
 * Successful Response
@@ -930,7 +930,7 @@ Delete an existing image for a Business.
     ```json
     {
       "message": "Successfully deleted",
-      "statusCode": 200
+      "status_code": 200
     }
     ```
 
@@ -943,7 +943,7 @@ Delete an existing image for a Business.
     ```json
     {
       "message": "Business Image couldn't be found",
-      "statusCode": 404
+      "status_code": 404
     }
     ```
 
@@ -955,7 +955,7 @@ Delete an existing image for a Review.
 * Require proper authorization: Review must belong to the current user
 * Request
   * Method: DELETE
-  * URL: /api/review-images/<int:imageId>
+  * URL: /api/review-images/<int:image_id>
   * Body: none
 
 * Successful Response
@@ -967,7 +967,7 @@ Delete an existing image for a Review.
     ```json
     {
       "message": "Successfully deleted",
-      "statusCode": 200
+      "status_code": 200
     }
     ```
 
@@ -980,7 +980,7 @@ Delete an existing image for a Review.
     ```json
     {
       "message": "Review Image couldn't be found",
-      "statusCode": 404
+      "status_code": 404
     }
     ```
 
@@ -1019,7 +1019,7 @@ Return businesses filtered by query parameters.
         {
           "id": 1,
           "name": "McDonald's",
-          "ownerId": 1,
+          "owner_id": 1,
           "address": "123 Disney Lane",
           "city": "San Francisco",
           "state": "California",
@@ -1032,9 +1032,9 @@ Return businesses filtered by query parameters.
           "price_range": 1,
           "phone_number": "111-111-1111",
           "website": "mcdonalds.com",
-          "createdAt": "2021-11-19 20:39:36",
-          "updatedAt": "2021-11-19 20:39:36",
-          "previewImage": "image url"
+          "created_at": "2021-11-19 20:39:36",
+          "updated_at": "2021-11-19 20:39:36",
+          "preview_image": "image.url"
         }
       ],
       "page": 2,
@@ -1051,17 +1051,16 @@ Return businesses filtered by query parameters.
     ```json
     {
       "message": "Validation Error",
-      "statusCode": 400,
+      "status_code": 400,
       "errors": {
         "page": "Page must be greater than or equal to 0",
         "size": "Size must be greater than or equal to 0",
-        "maxLat": "Maximum latitude is invalid",
-        "minLat": "Minimum latitude is invalid",
-        "minLng": "Maximum longitude is invalid",
-        "maxLng": "Minimum longitude is invalid",
-        "minPrice": "Maximum price must be greater than or equal to 0",
-        "maxPrice": "Minimum price must be greater than or equal to 0"
+        "max_lat": "Maximum latitude is invalid",
+        "min_lat": "Minimum latitude is invalid",
+        "min_lng": "Maximum longitude is invalid",
+        "max_lng": "Minimum longitude is invalid",
+        "min_price": "Maximum price must be greater than or equal to 0",
+        "max_price": "Minimum price must be greater than or equal to 0"
       }
     }
     ```
-
