@@ -390,6 +390,120 @@ Creates and returns a new business.
 
 ## Reviews
 ### Create a Review for a Business based on the Business's id
+### Get all Reviews of the Current User
+
+Returns all the reviews written by the current user.
+
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: /api/reviews/current
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Reviews": [
+        {
+          "id": 1,
+          "userId": 1,
+          "businessId": 1,
+          "review": "The best flapjacks I've ever had in my life!",
+          "stars": 5,
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36" ,
+          "User": {
+            "id": 1,
+            "firstName": "John",
+            "lastName": "Smith"
+          },
+          "business": {
+            "id": 1,
+            "ownerId": 1,
+            "address": "86 Task Lane",
+            "city": "Harbor City",
+            "state": "California",
+            "country": "United States of America",
+            "lat": 33.8121,
+            "lng": 117.9190,
+            "name": "The JAMB",
+            "price_range": 123,
+            "phone_number": "123-456-7890",
+            "website": "business.url",
+            "avg_rating": 4.5,
+            "preview_image": "image.url",
+          },
+          "ReviewImages": [
+            {
+              "id": 1,
+              "url": "image url"
+            }
+          ]
+        }
+      ]
+    }
+    ```
+
+### Get all Reviews by a business's id
+
+Returns all the reviews that belong to a business specified by id.
+
+* Require Authentication: false
+* Request
+  * Method: GET
+  * URL: /api/businesss/:businessId/reviews
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Reviews": [
+        {
+          "id": 1,
+          "userId": 1,
+          "businessId": 1,
+          "review": "This was an awesome business!",
+          "stars": 5,
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36" ,
+          "User": {
+            "id": 1,
+            "firstName": "John",
+            "lastName": "Smith"
+          },
+          "ReviewImages": [
+            {
+              "id": 1,
+              "url": "image url"
+            }
+          ],
+        }
+      ]
+    }
+    ```
+
+* Error response: Couldn't find a business with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Business couldn't be found",
+      "statusCode": 404
+    }
+    ```
 
 Create and return a new review for a Business specified by id.
 
