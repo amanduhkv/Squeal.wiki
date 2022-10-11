@@ -9,7 +9,7 @@
     ```json
     {
       "message": "Authentication required",
-      "statusCode": 401
+      "status_code": 401
     }
     ```
 ### All endpoints that require proper authorization and the correct user role(s) or permission(s)
@@ -22,7 +22,7 @@
     ```json
     {
       "message": "Forbidden",
-      "statusCode": 403
+      "status_code": 403
     }
     ```
 
@@ -45,8 +45,8 @@ Returns the information about the current user that is logged in.
     ```json
     {
       "id": 1,
-      "firstName": "John",
-      "lastName": "Smith",
+      "first_name": "John",
+      "last_name": "Smith",
       "email": "john.smith@gmail.com",
       "username": "JohnSmith"
     }
@@ -77,8 +77,8 @@ Logs in a current user with valid credentials and returns the current user's inf
     ```json
     {
       "id": 1,
-      "firstName": "John",
-      "lastName": "Smith",
+      "first_name": "John",
+      "last_name": "Smith",
       "email": "john.smith@gmail.com",
       "username": "JohnSmith",
       "token": ""
@@ -94,7 +94,7 @@ Logs in a current user with valid credentials and returns the current user's inf
     ```json
     {
       "message": "Invalid credentials",
-      "statusCode": 401
+      "status_code": 401
     }
     ```
 
@@ -107,7 +107,7 @@ Logs in a current user with valid credentials and returns the current user's inf
     ```json
     {
       "message": "Validation error",
-      "statusCode": 400,
+      "status_code": 400,
       "errors": {
         "credential": "Email is required",
         "password": "Password is required"
@@ -130,8 +130,8 @@ user's information.
 
     ```json
     {
-      "firstName": "John",
-      "lastName": "Smith",
+      "first_name": "John",
+      "last_name": "Smith",
       "email": "john.smith@gmail.com",
       "password": "secret password"
     }
@@ -146,8 +146,8 @@ user's information.
     ```json
     {
       "id": 1,
-      "firstName": "John",
-      "lastName": "Smith",
+      "first_name": "John",
+      "last_name": "Smith",
       "email": "john.smith@gmail.com",
       "token": ""
     }
@@ -162,7 +162,7 @@ user's information.
     ```json
     {
       "message": "User already exists",
-      "statusCode": 403,
+      "status_code": 403,
       "errors": {
         "email": "User with that email already exists"
       }
@@ -178,16 +178,52 @@ user's information.
     ```json
     {
       "message": "Validation error",
-      "statusCode": 400,
+      "status_code": 400,
       "errors": {
         "email": "Invalid email",
-        "firstName": "First Name is required",
-        "lastName": "Last Name is required"
+        "first_name": "First Name is required",
+        "last_name": "Last Name is required"
       }
     }
     ```
 
 ## Businesses
+### Get all Businesses
+Returns all of the current businesses.
+- Require Authentication: False
+- Request 
+  - Method: GET
+  - URL: /api/businesses
+  - Body: None
+- Successful Response
+  - Status Code: 200
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "Businesses": [
+        {
+          "id": 1,
+          "owner_id": 1,
+          "name": "The JAMB",
+          "address": "86 Task Lane",
+          "city": "Harbor City",
+          "state": "California",
+          "country": "United States of America",
+          "zipcode": "98675",
+          "lat": 33.8121,
+          "lng": 117.9190,
+          "description": "Jam out with a piece of lamb",
+          "price_range": 4,
+          "phone_number": "123-456-7890",
+          "website": "business url",
+          "created_at": "2022-10-10 22:33:44",
+          "updated_at": "2022-10-10 22:33:44"
+        }
+      ]
+    }
+
 
 ## Searches / Filters
 
