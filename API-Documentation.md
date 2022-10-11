@@ -246,11 +246,11 @@ Returns all of the businesses created by the current user.
           "website": "business.url",
           "avg_rating": 4.5,
           "preview_image": "image.url",
-          "Business Images": [
+          "Business_Images": [
             {
                "id": 1,
                "url": "image.url",
-               "preview": True
+               "preview": true
              }
            ],
           "created_at": "2022-10-10 22:33:44",
@@ -259,6 +259,63 @@ Returns all of the businesses created by the current user.
       ]
     }
     ```
+### Get Details of a Business from an id
+Returns the details of a business specified by its id.
+
+- Require Authentication: False
+- Request 
+  - Method: GET
+  - URL: /api/businesses/<int:business_id>
+  - Body: None
+-Successful Response
+  - Status Code: 200
+  - Headers: 
+    - Content-Type: application/json
+  - Body: 
+  ```json
+  {
+    "id": 1,
+    "owner_id": 1,
+    "name": "The JAMB",
+    "address": "86 Task Lane",
+    "city": "Harbor City",
+    "state": "California",
+    "country": "United States of America",
+    "zipcode": "98675",
+    "lat": 33.8121,
+    "lng": 117.9190,
+    "description": "Jam out with a piece of lamb",
+    "price_range": 4,
+    "phone_number": "123-456-7890",
+    "website": "business.url",
+    "avg_rating": 4.5,
+    "Business_Images": [
+      {
+        "id": 1,
+        "url": "image.url",
+        "preview": true
+       }
+     ],
+    "Owner": {
+       "id": 1,
+       "first_name": "John",
+       "last_name": "Smith"
+     }
+  }
+  ```
+- Error Response: Couldn't find Business with the Specified id
+  - Status Code: 404
+  - Headers: 
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "message": "Business couldn't be found.",
+      "status_code": 404
+    }
+    ```
+
+### Create a Business
 
 
 ## Searches / Filters
