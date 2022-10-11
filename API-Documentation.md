@@ -673,7 +673,7 @@ Update and return an existing review.
       "id": 1,
       "userId": 1,
       "businessId": 1,
-      "review": ""I loved the vibe~"",
+      "review": "I loved the vibe~",
       "stars": 5,
       "createdAt": "2021-11-19 20:39:36",
       "updatedAt": "2021-11-20 10:06:40"
