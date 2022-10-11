@@ -1,4 +1,3 @@
-# User Stories
 ## Users
 ### Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
@@ -125,27 +124,5 @@
     * I can click "Delete" to permanently delete a Review Image I have posted.
       * So that if I’ve posted any photos I no longer wish to have online, I can remove it
   * If I’m a business owner and I’m on the /users/<int:id>/my-businesses/<int:id>/ page:
-* I can click “Delete” to permanently delete a picture I posted
-* So that if I’ve posted any photos I no longer wish to have online, I can remove it
-Saved Businesses
-Create Saved Business
-As a logged in user, I want to be able to create a Saved Business list.
-When I'm on the users/<int:id> page:
-I can create a new Saved Business List.
-So that I have convenient access to a business’ detail page.
-As a logged in user, I want to be able to save a business to my Saved Business list.
-When I’m on the businesses/<int:id> page:
-I can save a new Saved Business.
-So that I have convenient access to the details for my saved businesses.
-Viewing Saved Businesses
-As a logged in or logged out user, I want to be able to view the businesses I have saved
-When I'm on the /users/<int:id>/saved-businesses page:
-I can view the names of the businesses that I have saved
-So that I can easily see details for businesses I have saved 
-Deleting Saved Businesses
-As a logged in user, I want to be able to delete a Saved Business from my Saved Business List.
-When I'm on the /businesses/<int:id>, or /users/<int:id>/saved-businesses pages:
-I can click "Delete" to permanently delete a Saved Business I have in my Saved Business List
-So that if I’m no longer interested in a business, it no longer shows up in my Saved Business List
-
-
+    * I can click “Delete” to permanently delete a picture I posted
+      * So that if I’ve posted any photos I no longer wish to have online, I can remove it
