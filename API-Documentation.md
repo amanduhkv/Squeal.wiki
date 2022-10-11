@@ -189,8 +189,10 @@ user's information.
 
 ## Businesses
 
+## Searches / Filters
+
 ## Reviews
 
-## Saved Businesses
-
 ## Images
+
+## Bonus: Saved Businesses
