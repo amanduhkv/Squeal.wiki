@@ -1,6 +1,6 @@
 # Welcome to the Squeal wiki!
 
-## [Backend API Documentation](https://github.com/amanduhkv/Squeal/wiki/API-Documentation)
+## [Backend API Documentation](https://github.com/amanduhkv/Squeal/wiki/Backend-API-Documentation)
   API routes used to interact with the database.
 
 ## [Database Schema](https://github.com/amanduhkv/Squeal/wiki/Database-Schema)
