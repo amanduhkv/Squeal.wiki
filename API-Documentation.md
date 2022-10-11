@@ -389,14 +389,14 @@ Creates and returns a new business.
 ## Searches / Filters
 
 ## Reviews
-### Create a Review for a business based on the business's id
+### Create a Review for a Business based on the Business's id
 
-Create and return a new review for a business specified by id.
+Create and return a new review for a Business specified by id.
 
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: /api/businesss/:businessId/reviews
+  * URL: /api/businesses/:businessId/reviews
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -443,7 +443,7 @@ Create and return a new review for a business specified by id.
     }
     ```
 
-* Error response: Couldn't find a business with the specified id
+* Error response: Couldn't find a Business with the specified id
   * Status Code: 404
   * Headers:
     * Content-Type: application/json
@@ -451,12 +451,12 @@ Create and return a new review for a business specified by id.
 
     ```json
     {
-      "message": "business couldn't be found",
+      "message": "Business couldn't be found",
       "statusCode": 404
     }
     ```
 
-* Error response: Review from the current user already exists for the business
+* Error response: Review from the current user already exists for the Business
   * Status Code: 403
   * Headers:
     * Content-Type: application/json
@@ -543,7 +543,7 @@ Update and return an existing review.
 
     ```json
     {
-      "review": "This was an awesome business!",
+      "review": "I loved the vibe~",
       "stars": 5,
     }
     ```
@@ -559,7 +559,7 @@ Update and return an existing review.
       "id": 1,
       "userId": 1,
       "businessId": 1,
-      "review": "This was an awesome business!",
+      "review": ""I loved the vibe~"",
       "stars": 5,
       "createdAt": "2021-11-19 20:39:36",
       "updatedAt": "2021-11-20 10:06:40"
