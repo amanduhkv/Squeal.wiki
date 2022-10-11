@@ -636,7 +636,7 @@ Returns all the reviews that belong to a Business specified by id.
           "review": "This was an awesome business!",
           "stars": 5,
           "created_at": "2021-11-19 20:39:36",
-          "updated_at": "2021-11-19 20:39:36" ,
+          "updated_at": "2021-11-19 20:39:36",
           "User": {
             "id": 1,
             "first_name": "John",
