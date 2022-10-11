@@ -12,7 +12,7 @@
 * A business can be deleted if the session user is the owner of the business.
 
 ## Search / Filter
-* A search filter can be created.
+* Search filters can be created.
 * Search filters can be read.
 * Search filters can be updated.
 * Search filters can be removed/deleted.
