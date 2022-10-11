@@ -53,6 +53,7 @@ Returns the information about the current user that is logged in.
     ```
 ### Log in a User
 Logs in a current user with valid credentials and returns the current user's information.
+
 * Require Authentication: false
 * Request
   * Method: POST
@@ -60,20 +61,17 @@ Logs in a current user with valid credentials and returns the current user's inf
   * Headers:
     * Content-Type: application/json
   * Body:
-
     ```json
     {
       "credential": "john.smith@gmail.com",
       "password": "secret password"
     }
     ```
-
 * Successful Response
   * Status Code: 200
   * Headers:
     * Content-Type: application/json
   * Body:
-
     ```json
     {
       "id": 1,
@@ -84,20 +82,17 @@ Logs in a current user with valid credentials and returns the current user's inf
       "token": ""
     }
     ```
-
 * Error Response: Invalid credentials
   * Status Code: 401
   * Headers:
     * Content-Type: application/json
   * Body:
-
     ```json
     {
       "message": "Invalid credentials",
       "status_code": 401
     }
     ```
-
 * Error response: Body validation errors
   * Status Code: 400
   * Headers:
@@ -114,9 +109,7 @@ Logs in a current user with valid credentials and returns the current user's inf
       }
     }
     ```
-
 ### Sign Up a User
-
 Creates a new user, logs them in as the current user, and returns the current
 user's information.
 
@@ -127,7 +120,6 @@ user's information.
   * Headers:
     * Content-Type: application/json
   * Body:
-
     ```json
     {
       "first_name": "John",
@@ -136,13 +128,11 @@ user's information.
       "password": "secret password"
     }
     ```
-
 * Successful Response
   * Status Code: 200
   * Headers:
     * Content-Type: application/json
   * Body:
-
     ```json
     {
       "id": 1,
@@ -152,13 +142,11 @@ user's information.
       "token": ""
     }
     ```
-
 * Error response: User already exists with the specified email
   * Status Code: 403
   * Headers:
     * Content-Type: application/json
   * Body:
-
     ```json
     {
       "message": "User already exists",
@@ -168,13 +156,11 @@ user's information.
       }
     }
     ```
-
 * Error response: Body validation errors
   * Status Code: 400
   * Headers:
     * Content-Type: application/json
   * Body:
-
     ```json
     {
       "message": "Validation error",
@@ -187,9 +173,11 @@ user's information.
     }
     ```
 
+
 ## Businesses
 ### Get all Businesses
 Returns all of the current businesses.
+
 - Require Authentication: False
 - Request 
   - Method: GET
@@ -217,12 +205,53 @@ Returns all of the current businesses.
           "description": "Jam out with a piece of lamb",
           "price_range": 4,
           "phone_number": "123-456-7890",
-          "website": "business url",
+          "website": "business.url",
+          "avg_rating": 4.5,
+          "preview_image": "image.url"
           "created_at": "2022-10-10 22:33:44",
           "updated_at": "2022-10-10 22:33:44"
         }
       ]
     }
+    ```
+### Get all Businesses Owned by the Current User
+Returns all of the businesses created by the current user.
+
+- Require Authentication: True
+- Request
+  - Method: GET
+  - URL: /api/businesses/current
+  - Body: None
+- Successful Response
+  - Status Code: 200
+  - Headers: Content-Type: application/json
+  - Body: 
+    ```json
+    {
+      "Businesses": [
+        {
+          "id": 1,
+          "owner_id": 1,
+          "name": "The JAMB",
+          "address": "86 Task Lane",
+          "city": "Harbor City",
+          "state": "California",
+          "country": "United States of America",
+          "zipcode": "98675",
+          "lat": 33.8121,
+          "lng": 117.9190,
+          "description": "Jam out with a piece of lamb",
+          "price_range": 4,
+          "phone_number": "123-456-7890",
+          "website": "business.url",
+          "avg_rating": 4.5,
+          "preview_image": "image.url"
+          "created_at": "2022-10-10 22:33:44",
+          "updated_at": "2022-10-10 22:33:44"
+        }
+      ]
+    }
+    ```
 
 
 ## Searches / Filters
