@@ -665,7 +665,7 @@ Returns all the reviews that belong to a Business specified by id.
       "statusCode": 404
     }
     ```
-
+### Create a Review by a Business's id
 Create and return a new review for a Business specified by id.
 
 * Require Authentication: true
