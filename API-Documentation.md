@@ -259,5 +259,3 @@ Returns all of the businesses created by the current user.
 ## Reviews
 
 ## Images
-
-## Bonus: Saved Businesses
