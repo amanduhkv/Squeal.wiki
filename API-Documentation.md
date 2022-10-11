@@ -316,7 +316,29 @@ Returns the details of a business specified by its id.
     ```
 
 ### Create a Business
+Creates and returns a new business.
 
+- Require Authentication: True
+- Request: 
+  - Method: POST
+  - URL: /api/businesses
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+    ```json
+    {
+      "name": "The JAMB",
+      "address": "86 Task Lane",
+      "city": "Harbor City",
+      "state": "California",
+      "country": "United States of America",
+      "zipcode": "98675",
+      "description": "Jam out with a piece of lamb",
+      "price_range": 4,
+      "phone_number": "123-456-7890",
+      "website": "business.url",
+    }
+    ```
 
 ## Searches / Filters
 
