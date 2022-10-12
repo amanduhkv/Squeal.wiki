@@ -202,10 +202,8 @@ Returns all of the current businesses.
           "zipcode": "98675",
           "lat": 33.8121,
           "lng": 117.9190,
-          "description": "Jam out with a piece of lamb",
           "price_range": 4,
           "phone_number": "123-456-7890",
-          "website": "business.url",
           "avg_rating": 4.5,
           "preview_image": "image.url"
           "created_at": "2022-10-10 22:33:44",
@@ -240,10 +238,8 @@ Returns all of the businesses created by the current user.
           "zipcode": "98675",
           "lat": 33.8121,
           "lng": 117.9190,
-          "description": "Jam out with a piece of lamb",
           "price_range": 4,
           "phone_number": "123-456-7890",
-          "website": "business.url",
           "avg_rating": 4.5,
           "preview_image": "image.url",
           "Business_Images": [
@@ -284,10 +280,8 @@ Returns the details of a business specified by its id.
     "zipcode": "98675",
     "lat": 33.8121,
     "lng": 117.9190,
-    "description": "Jam out with a piece of lamb",
     "price_range": 4,
     "phone_number": "123-456-7890",
-    "website": "business.url",
     "avg_rating": 4.5,
     "Business_Images": [
       {
@@ -333,10 +327,8 @@ Creates and returns a new business.
       "state": "California",
       "country": "United States of America",
       "zipcode": "98675",
-      "description": "Jam out with a piece of lamb",
       "price_range": 4,
-      "phone_number": "123-456-7890",
-      "website": "business.url",
+      "phone_number": "123-456-7890"
     }
     ```
 - Successful Response
@@ -354,10 +346,8 @@ Creates and returns a new business.
       "state": "California",
       "country": "United States of America",
       "zipcode": "98675",
-      "description": "Jam out with a piece of lamb",
       "price_range": 4,
       "phone_number": "123-456-7890",
-      "website": "business.url",
       "created_at": "2022-10-10 22:33:44",
       "updated_at": "2022-10-10 22:33:44"
     }
@@ -378,10 +368,8 @@ Creates and returns a new business.
          "state": "State is required.",
          "country": "Country is required.",
          "zipcode": "Zip code is required.",
-         "description": "Description is required.",
          "price_range": "Price range is required.",
-         "phone_number": "Business phone number is required.",
-         "website": "Business website is required."
+         "phone_number": "Business phone number is required."
        }
     }
     ```
@@ -446,10 +434,8 @@ Updates and returns an existing business.
       "state": "California",
       "country": "United States of America",
       "zipcode": "98675",
-      "description": "Jam out with a piece of lamb",
       "price_range": 4,
       "phone_number": "123-456-7890",
-      "website": "business.url",
     }
     ```
 - Successful Response
@@ -467,10 +453,8 @@ Updates and returns an existing business.
       "state": "California",
       "country": "United States of America",
       "zipcode": "98675",
-      "description": "Jam out with a piece of lamb",
       "price_range": 4,
       "phone_number": "123-456-7890",
-      "website": "business.url",
       "created_at": "2022-10-10 22:33:44",
       "updated_at": "2022-10-10 22:33:44"
     }
@@ -493,10 +477,8 @@ Updates and returns an existing business.
         "state": "California",
         "country": "United States of America",
         "zipcode": "98675",
-        "description": "Jam out with a piece of lamb",
         "price_range": 4,
         "phone_number": "123-456-7890",
-        "website": "business.url",
         "created_at": "2022-10-10 22:33:44",
         "updated_at": "2022-10-10 22:33:44"
         }
@@ -595,7 +577,6 @@ Returns all the reviews written by the current user.
             "name": "The JAMB",
             "price_range": 123,
             "phone_number": "123-456-7890",
-            "website": "business.url",
             "avg_rating": 4.5,
             "preview_image": "image.url",
           },
@@ -1028,10 +1009,8 @@ Return businesses filtered by query parameters.
           "lat": 37.7645358,
           "lng": -122.4730327,
           "name": "App Academy",
-          "description": "Place where web developers are created",
           "price_range": 1,
           "phone_number": "111-111-1111",
-          "website": "mcdonalds.com",
           "created_at": "2021-11-19 20:39:36",
           "updated_at": "2021-11-19 20:39:36",
           "preview_image": "image.url"
