@@ -4,7 +4,7 @@ The page renders a navigation bar with login and sign up buttons and a search ba
 
 Whether logged in or not, the page displays the most recent activity on Squeal as well as different types of food that users are able to search for.
 
-### List Business Button
+#### List Business Button
 This page renders a button that leads logged in users to a form where they can input information to list a new business.
 
 #### Log in Modal
