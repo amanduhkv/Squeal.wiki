@@ -181,7 +181,7 @@ Returns all of the current businesses.
 - Require Authentication: False
 - Request
   - Method: GET
-  - URL: /api/businesses
+  - URL: /api/biz
   - Body: None
 - Successful Response
   - Status Code: 200
@@ -220,7 +220,7 @@ Returns all of the businesses created by the current user.
 - Require Authentication: True
 - Request
   - Method: GET
-  - URL: /api/businesses/current
+  - URL: /api/biz/current
   - Body: None
 - Successful Response
   - Status Code: 200
@@ -265,7 +265,7 @@ Returns the details of a business specified by its id.
 - Require Authentication: False
 - Request
   - Method: GET
-  - URL: /api/businesses/<int:business_id>
+  - URL: /api/biz/<int:biz_id>
   - Body: None
 -Successful Response
   - Status Code: 200
@@ -321,7 +321,7 @@ Creates and returns a new business.
 - Require Authentication: True
 - Request:
   - Method: POST
-  - URL: /api/businesses
+  - URL: /api/biz
   - Headers:
     - Content-Type: application/json
   - Body:
@@ -393,7 +393,7 @@ Create and return a new image for a business specified by its id.
 - Require Proper Authorization: Business must belong to the current logged in user.
 - Request
   - Method: POST
-  - URL: /api/business/<int:business_id>
+  - URL: /api/biz/<int:biz_id>
   - Headers:
     - Content-Type: application/json
   - Body:
@@ -434,7 +434,7 @@ Updates and returns an existing business.
 - Require Proper Authorization: Business must belong to the current logged in user.
 - Request
   - Method: PUT
-  - URL: /api/businesses/<int:business_id>
+  - URL: /api/biz/<int:biz_id>
   - Headers:
     - Content-Type: application/json
   - Body:
@@ -522,7 +522,7 @@ Deletes an existing business.
 - Require Proper Authorization: Business must belong to the current logged in user.
 - Request
   - Method: DELETE
-  - URL: /api/businesses/<int:business_id>
+  - URL: /api/biz/<int:biz_id>
   - Body: None
 - Successful Response
   - Status Code: 200
@@ -617,7 +617,7 @@ Returns all the reviews that belong to a Business specified by id.
 * Require Authentication: False
 * Request
   * Method: GET
-  * URL: /api/businesses/<int:business_id>/reviews
+  * URL: /api/biz/<int:biz_id>/reviews
   * Body: none
 
 * Successful Response
@@ -671,7 +671,7 @@ Create and return a new review for a Business specified by id.
 * Require Authentication: True
 * Request
   * Method: POST
-  * URL: /api/businesses/<int:business_id>/reviews
+  * URL: /api/biz/<int:biz_id>/reviews
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -752,7 +752,7 @@ Create and return a new image for a review specified by id.
 * Require proper authorization: Review must belong to the current user
 * Request
   * Method: POST
-  * URL: /api/reviews/<int:business_id>/images
+  * URL: /api/reviews/<int:biz_id>/images
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -918,7 +918,7 @@ Delete an existing image for a Business.
 * Require proper authorization: Business must belong to the current user
 * Request
   * Method: DELETE
-  * URL: /api/business-images/<int:image_id>
+  * URL: /api/biz-images/<int:image_id>
   * Body: none
 
 * Successful Response
@@ -991,7 +991,7 @@ Return businesses filtered by query parameters.
 * Require Authentication: false
 * Request
   * Method: GET
-  * URL: /api/businesses
+  * URL: /api/biz
   * Query Parameters
     * page: integer, minimum: 1, maximum: 10, default: 1
     * size: integer, minimum: 1, maximum: 20, default: 20
