@@ -899,7 +899,7 @@ Delete an existing image for a Business.
 * Require proper authorization: Business must belong to the current user
 * Request
   * Method: DELETE
-  * URL: /api/biz-images/<int:image_id>
+  * URL: /api/images/<int:image_id>
   * Body: none
 
 * Successful Response
@@ -936,7 +936,7 @@ Delete an existing image for a Review.
 * Require proper authorization: Review must belong to the current user
 * Request
   * Method: DELETE
-  * URL: /api/review-images/<int:image_id>
+  * URL: /api/images/<int:image_id>
   * Body: none
 
 * Successful Response
