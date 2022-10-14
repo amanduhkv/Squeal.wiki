@@ -381,7 +381,7 @@ Create and return a new image for a business specified by its id.
 - Require Proper Authorization: Business must belong to the current logged in user.
 - Request
   - Method: POST
-  - URL: /api/biz/<int:biz_id>
+  - URL: /api/biz/<int:biz_id>/images
   - Headers:
     - Content-Type: application/json
   - Body:
@@ -733,7 +733,7 @@ Create and return a new image for a review specified by id.
 * Require proper authorization: Review must belong to the current user
 * Request
   * Method: POST
-  * URL: /api/reviews/<int:biz_id>/images
+  * URL: /api/reviews/<int:review_id>/images
   * Headers:
     * Content-Type: application/json
   * Body:
