@@ -227,8 +227,28 @@ Returns all of the current businesses.
           "price_range": "$$",
           "phone_number": "123-456-7890",
           "avg_rating": 4.5,
-          "types": "donuts",
-          "transactions": "restaurant_reservation"
+          "types": [
+            {
+              "id": 1,
+              "type": "Bakeries",
+              "alias": "bakeries",
+            },
+            {
+              "id": 2,
+              "type": "Donuts",
+              "alias": "donuts",
+            }
+          ],
+          "transactions": [
+            {
+              "id": 1,
+              "transaction": "pickup",
+            },
+            {
+              "id": 3,
+              "transaction": "delivery",
+            },
+          ]
         }
       ]
     }
@@ -262,8 +282,28 @@ Returns all of the businesses created by the current user.
           "price_range": "$$",
           "phone_number": "123-456-7890",
           "avg_rating": 4.5,
-          "types": "donuts",
-          "transactions": "restaurant_reservation"
+          "types": [
+            {
+              "id": 1,
+              "type": "Bakeries",
+              "alias": "bakeries",
+            },
+            {
+              "id": 2,
+              "type": "Donuts",
+              "alias": "donuts",
+            }
+          ],
+          "transactions": [
+            {
+              "id": 1,
+              "transaction": "pickup",
+            },
+            {
+              "id": 3,
+              "transaction": "delivery",
+            },
+          ],
           "Business_Images": [
             {
                "id": 1,
@@ -303,8 +343,28 @@ Returns the details of a business specified by its id.
     "price_range": "$$",
     "phone_number": "123-456-7890",
     "avg_rating": 4.5,
-    "types": "donuts",
-    "transactions": "restaurant_reservation"
+    "types": [
+      {
+        "id": 1,
+        "type": "Bakeries",
+        "alias": "bakeries",
+      },
+      {
+        "id": 2,
+        "type": "Donuts",
+        "alias": "donuts",
+      }
+    ],
+    "transactions": [
+      {
+        "id": 1,
+        "transaction": "pickup",
+      },
+      {
+        "id": 3,
+        "transaction": "delivery",
+      },
+    ],
     "Business_Images": [
       {
         "id": 1,
@@ -354,8 +414,28 @@ Creates and returns a new business.
       "zipcode": "98675",
       "price_range": "$$",
       "phone_number": "123-456-7890",
-      "types": "donuts",
-      "transactions": "restaurant_reservation"
+      "types": [
+        {
+          "id": 1,
+          "type": "Bakeries",
+          "alias": "bakeries",
+        },
+        {
+          "id": 2,
+          "type": "Donuts",
+          "alias": "donuts",
+        }
+      ],
+      "transactions": [
+        {
+          "id": 1,
+          "transaction": "pickup",
+        },
+        {
+          "id": 3,
+          "transaction": "delivery",
+        },
+      ],
     }
     ```
 - Successful Response
@@ -375,8 +455,28 @@ Creates and returns a new business.
       "zipcode": "98675",
       "price_range": "$$",
       "phone_number": "123-456-7890",
-      "types": "donuts",
-      "transactions": "restaurant_reservation"
+      "types": [
+        {
+          "id": 1,
+          "type": "Bakeries",
+          "alias": "bakeries",
+        },
+        {
+          "id": 2,
+          "type": "Donuts",
+          "alias": "donuts",
+        }
+      ],
+      "transactions": [
+        {
+          "id": 1,
+          "transaction": "pickup",
+        },
+        {
+          "id": 3,
+          "transaction": "delivery",
+        },
+      ],
     }
     ```
 - Error Response: Body Validation Error
@@ -463,8 +563,28 @@ Updates and returns an existing business.
       "zipcode": "98675",
       "price_range": "$$",
       "phone_number": "123-456-7890",
-      "types": "donuts",
-      "transactions": "restaurant_reservation"
+      "types": [
+        {
+          "id": 1,
+          "type": "Bakeries",
+          "alias": "bakeries",
+        },
+        {
+          "id": 2,
+          "type": "Donuts",
+          "alias": "donuts",
+        }
+      ],
+      "transactions": [
+        {
+          "id": 1,
+          "transaction": "pickup",
+        },
+        {
+          "id": 3,
+          "transaction": "delivery",
+        },
+      ],
     }
     ```
 - Successful Response
@@ -484,8 +604,28 @@ Updates and returns an existing business.
       "zipcode": "98675",
       "price_range": "$$",
       "phone_number": "123-456-7890",
-      "types": "donuts",
-      "transactions": "restaurant_reservation"
+      "types": [
+        {
+          "id": 1,
+          "type": "Bakeries",
+          "alias": "bakeries",
+        },
+        {
+          "id": 2,
+          "type": "Donuts",
+          "alias": "donuts",
+        }
+      ],
+      "transactions": [
+        {
+          "id": 1,
+          "transaction": "pickup",
+        },
+        {
+          "id": 3,
+          "transaction": "delivery",
+        },
+      ],
     }
     ```
 - Error Response: Body Validation Error
@@ -603,8 +743,28 @@ Returns all the reviews written by the current user.
             "phone_number": "123-456-7890",
             "avg_rating": 4.5,
             "preview_image": "image.url",
-            "types": "donuts",
-            "transactions": "restaurant_reservation"
+            "types": [
+              {
+                "id": 1,
+                "type": "Bakeries",
+                "alias": "bakeries",
+              },
+              {
+                "id": 2,
+                "type": "Donuts",
+                "alias": "donuts",
+              }
+            ],
+            "transactions": [
+              {
+                "id": 1,
+                "transaction": "pickup",
+              },
+              {
+                "id": 3,
+                "transaction": "delivery",
+              },
+            ],
           },
           "Review_Images": [
             {
