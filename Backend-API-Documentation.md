@@ -48,7 +48,9 @@ Returns the information about the current user that is logged in.
       "first_name": "John",
       "last_name": "Smith",
       "email": "john.smith@gmail.com",
-      "username": "JohnSmith"
+      "username": "JohnSmith",
+      "profile_pic": "profile_pic.url",
+      "zipcode": "99999"
     }
     ```
 ### Log in a User
