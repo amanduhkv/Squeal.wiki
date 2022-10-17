@@ -770,20 +770,6 @@ Create and return a new image for a review specified by id.
     }
     ```
 
-* Error response: Cannot add any more images because there is a maximum of 10
-  images per review
-  * Status Code: 403
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "message": "Maximum number of images for this review was reached",
-      "statusCode": 403
-    }
-    ```
-
 ### Edit a Review
 
 Update and return an existing review.
