@@ -412,6 +412,8 @@ Creates and returns a new business.
       "state": "California",
       "country": "United States of America",
       "zipcode": "98675",
+      "lat": 33.8121,
+      "lng": 117.9190,
       "price_range": "$$",
       "phone_number": "123-456-7890",
       "types": [
