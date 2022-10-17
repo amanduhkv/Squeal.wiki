@@ -79,7 +79,8 @@ Logs in a current user with valid credentials and returns the current user's inf
       "last_name": "Smith",
       "email": "john.smith@gmail.com",
       "username": "JohnSmith",
-      "token": ""
+      "profile_pic": "profile_pic.url",
+      "zipcode": "99999"
     }
     ```
 * Error Response: Invalid credentials
@@ -125,7 +126,9 @@ user's information.
       "first_name": "John",
       "last_name": "Smith",
       "email": "john.smith@gmail.com",
-      "password": "secret password"
+      "password": "secret password",
+      "profile_pic": "profile_pic.url",
+      "zipcode": "99999"
     }
     ```
 * Successful Response
@@ -139,7 +142,8 @@ user's information.
       "first_name": "John",
       "last_name": "Smith",
       "email": "john.smith@gmail.com",
-      "token": ""
+      "profile_pic": "profile_pic.url",
+      "zipcode": "99999"
     }
     ```
 * Error response: User already exists with the specified email
@@ -202,12 +206,11 @@ Returns all of the current businesses.
           "zipcode": "98675",
           "lat": 33.8121,
           "lng": 117.9190,
-          "price_range": 4,
+          "price_range": "$$",
           "phone_number": "123-456-7890",
           "avg_rating": 4.5,
-          "preview_image": "image.url"
-          "created_at": "2022-10-10 22:33:44",
-          "updated_at": "2022-10-10 22:33:44"
+          "types": "donuts",
+          "transactions": "restaurant_reservation"
         }
       ]
     }
@@ -238,19 +241,18 @@ Returns all of the businesses created by the current user.
           "zipcode": "98675",
           "lat": 33.8121,
           "lng": 117.9190,
-          "price_range": 4,
+          "price_range": "$$",
           "phone_number": "123-456-7890",
           "avg_rating": 4.5,
-          "preview_image": "image.url",
+          "types": "donuts",
+          "transactions": "restaurant_reservation"
           "Business_Images": [
             {
                "id": 1,
                "url": "image.url",
-               "preview": true
+               "review_id": null
              }
-           ],
-          "created_at": "2022-10-10 22:33:44",
-          "updated_at": "2022-10-10 22:33:44"
+           ]
         }
       ]
     }
@@ -280,20 +282,25 @@ Returns the details of a business specified by its id.
     "zipcode": "98675",
     "lat": 33.8121,
     "lng": 117.9190,
-    "price_range": 4,
+    "price_range": "$$",
     "phone_number": "123-456-7890",
     "avg_rating": 4.5,
+    "types": "donuts",
+    "transactions": "restaurant_reservation"
     "Business_Images": [
       {
         "id": 1,
         "url": "image.url",
-        "preview": true
+        "review_id": null
        }
      ],
     "Owner": {
        "id": 1,
        "first_name": "John",
        "last_name": "Smith"
+       "email": "john.smith@gmail.com",
+       "profile_pic": "profile_pic.url",
+       "zipcode": "99999"
      }
   }
   ```
@@ -327,8 +334,10 @@ Creates and returns a new business.
       "state": "California",
       "country": "United States of America",
       "zipcode": "98675",
-      "price_range": 4,
-      "phone_number": "123-456-7890"
+      "price_range": "$$",
+      "phone_number": "123-456-7890",
+      "types": "donuts",
+      "transactions": "restaurant_reservation"
     }
     ```
 - Successful Response
@@ -346,10 +355,10 @@ Creates and returns a new business.
       "state": "California",
       "country": "United States of America",
       "zipcode": "98675",
-      "price_range": 4,
+      "price_range": "$$",
       "phone_number": "123-456-7890",
-      "created_at": "2022-10-10 22:33:44",
-      "updated_at": "2022-10-10 22:33:44"
+      "types": "donuts",
+      "transactions": "restaurant_reservation"
     }
     ```
 - Error Response: Body Validation Error
@@ -434,8 +443,10 @@ Updates and returns an existing business.
       "state": "California",
       "country": "United States of America",
       "zipcode": "98675",
-      "price_range": 4,
+      "price_range": "$$",
       "phone_number": "123-456-7890",
+      "types": "donuts",
+      "transactions": "restaurant_reservation"
     }
     ```
 - Successful Response
@@ -453,10 +464,10 @@ Updates and returns an existing business.
       "state": "California",
       "country": "United States of America",
       "zipcode": "98675",
-      "price_range": 4,
+      "price_range": "$$",
       "phone_number": "123-456-7890",
-      "created_at": "2022-10-10 22:33:44",
-      "updated_at": "2022-10-10 22:33:44"
+      "types": "donuts",
+      "transactions": "restaurant_reservation"
     }
     ```
 - Error Response: Body Validation Error
@@ -469,19 +480,14 @@ Updates and returns an existing business.
       "message" : "Validation Error",
       "status_code": 400,
       "errors": {
-        "id": 1,
-        "owner_id": "1",
-        "name": "The JAMB",
-        "address": "86 Task Lane",
-        "city": "Harbor City",
-        "state": "California",
-        "country": "United States of America",
-        "zipcode": "98675",
-        "price_range": 4,
-        "phone_number": "123-456-7890",
-        "created_at": "2022-10-10 22:33:44",
-        "updated_at": "2022-10-10 22:33:44"
-        }
+         "name": "Name of business is required.",
+         "address": "Address is required.",
+         "city": "City is required.",
+         "state": "State is required.",
+         "country": "Country is required.",
+         "zipcode": "Zip code is required.",
+         "price_range": "Price range is required.",
+         "phone_number": "Business phone number is required."
     }
     ```
 - Error Response: Couldn't find a Business with the Specified id
@@ -575,14 +581,18 @@ Returns all the reviews written by the current user.
             "lat": 33.8121,
             "lng": 117.9190,
             "name": "The JAMB",
-            "price_range": 123,
+            "price_range": "$$",
             "phone_number": "123-456-7890",
             "avg_rating": 4.5,
             "preview_image": "image.url",
+            "types": "donuts",
+            "transactions": "restaurant_reservation"
           },
           "Review_Images": [
             {
               "id": 1,
+              "review_id": 1,
+              "business_id": 1,
               "url": "image.url"
             }
           ]
@@ -617,15 +627,19 @@ Returns all the reviews that belong to a Business specified by id.
           "review": "This was an awesome business!",
           "rating": 5,
           "created_at": "2021-11-19 20:39:36",
-          "updated_at": "2021-11-19 20:39:36",
           "User": {
             "id": 1,
             "first_name": "John",
             "last_name": "Smith"
+            "email": "john.smith@gmail.com",
+            "profile_pic": "profile_pic.url",
+            "zipcode": "99999"
           },
           "Review_Images": [
             {
               "id": 1,
+              "review_id": 1,
+              "business_id": 1,
               "url": "image.url"
             }
           ],
@@ -677,8 +691,7 @@ Create and return a new review for a Business specified by id.
       "business_id": 1,
       "review": "I loved the vibe~",
       "rating": 5,
-      "created_at": "2021-11-19 20:39:36",
-      "updated_at": "2021-11-19 20:39:36"
+      "created_at": "2021-11-19 20:39:36"
     }
     ```
 
@@ -752,7 +765,9 @@ Create and return a new image for a review specified by id.
 
     ```json
     {
-      "id": 1,
+      "id": 2,
+      "review_id": 1,
+      "business_id": 1,
       "url": "image.url"
     }
     ```
@@ -803,8 +818,7 @@ Update and return an existing review.
       "business_id": 1,
       "review": "I loved the vibe~",
       "rating": 5,
-      "created_at": "2021-11-19 20:39:36",
-      "updated_at": "2021-11-20 10:06:40"
+      "created_at": "2021-11-19 20:39:36"
     }
     ```
 
