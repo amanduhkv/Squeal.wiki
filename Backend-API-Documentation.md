@@ -65,7 +65,7 @@ Logs in a current user with valid credentials and returns the current user's inf
   * Body:
     ```json
     {
-      "credential": "john.smith@gmail.com",
+      "email": "john.smith@gmail.com",
       "password": "secret password"
     }
     ```
@@ -127,6 +127,7 @@ user's information.
     {
       "first_name": "John",
       "last_name": "Smith",
+      "username": "JohnSmith",
       "email": "john.smith@gmail.com",
       "password": "secret password",
       "profile_pic": "profile_pic.url",
@@ -143,6 +144,7 @@ user's information.
       "id": 1,
       "first_name": "John",
       "last_name": "Smith",
+      "username": "JohnSmith",
       "email": "john.smith@gmail.com",
       "profile_pic": "profile_pic.url",
       "zipcode": "99999"
@@ -159,6 +161,20 @@ user's information.
       "status_code": 403,
       "errors": {
         "email": "User with that email already exists"
+      }
+    }
+    ```
+* Error response: User already exists with the specified username
+  * Status Code: 403
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      "message": "User already exists",
+      "status_code": 403,
+      "errors": {
+        "username": "User with that username already exists"
       }
     }
     ```
