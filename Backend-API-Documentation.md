@@ -557,7 +557,7 @@ Returns all the reviews written by the current user.
           "user_id": 1,
           "business_id": 1,
           "review": "The best flapjacks I've ever had in my life!",
-          "stars": 5,
+          "ratings": 5,
           "created_at": "2021-11-19 20:39:36",
           "updated_at": "2021-11-19 20:39:36" ,
           "User": {
@@ -615,7 +615,7 @@ Returns all the reviews that belong to a Business specified by id.
           "user_id": 1,
           "business_id": 1,
           "review": "This was an awesome business!",
-          "stars": 5,
+          "ratings": 5,
           "created_at": "2021-11-19 20:39:36",
           "updated_at": "2021-11-19 20:39:36",
           "User": {
@@ -660,7 +660,7 @@ Create and return a new review for a Business specified by id.
     ```json
     {
       "review": "I loved the vibe~",
-      "stars": 5,
+      "ratings": 5,
     }
     ```
 
@@ -676,7 +676,7 @@ Create and return a new review for a Business specified by id.
       "user_id": 1,
       "business_id": 1,
       "review": "I loved the vibe~",
-      "stars": 5,
+      "ratings": 5,
       "created_at": "2021-11-19 20:39:36",
       "updated_at": "2021-11-19 20:39:36"
     }
@@ -694,7 +694,7 @@ Create and return a new review for a Business specified by id.
       "status_code": 400,
       "errors": {
         "review": "Review text is required",
-        "stars": "Stars must be an integer from 1 to 5",
+        "ratings": "Ratings must be an integer from 1 to 5",
       }
     }
     ```
@@ -800,7 +800,7 @@ Update and return an existing review.
     ```json
     {
       "review": "I loved the vibe~",
-      "stars": 5,
+      "ratings": 5,
     }
     ```
 
@@ -816,7 +816,7 @@ Update and return an existing review.
       "user_id": 1,
       "business_id": 1,
       "review": "I loved the vibe~",
-      "stars": 5,
+      "ratings": 5,
       "created_at": "2021-11-19 20:39:36",
       "updated_at": "2021-11-20 10:06:40"
     }
@@ -834,7 +834,7 @@ Update and return an existing review.
       "status_code": 400,
       "errors": {
         "review": "Review text is required",
-        "stars": "Stars must be an integer from 1 to 5",
+        "ratings": "Ratings must be an integer from 1 to 5",
       }
     }
     ```
