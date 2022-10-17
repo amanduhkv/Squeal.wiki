@@ -516,8 +516,7 @@ Create and return a new image for a business specified by its id.
   - Body:
     ```json
     {
-      "url": "image.url",
-      "preview": true
+      "url": "image.url"
     }
     ```
 - Successful Response
@@ -529,7 +528,8 @@ Create and return a new image for a business specified by its id.
     {
       "id": 1,
       "url": "image.url",
-      "preview": true
+      "review_id": null,
+      "business_id: 1
     }
     ```
 - Error Response: Couldn't find a Business with the Specified id
