@@ -246,6 +246,20 @@ Returns all of the current businesses.
               "id": 3,
               "transaction": "delivery",
             },
+          ],
+          "Review": {
+            {
+              "preview_review": "Such an awesome place!",
+              "review_length": 3
+            }
+          },
+          "Business_Images": [
+            {
+               "id": 1,
+               "business_id": 1,
+               "review_id": null,
+               "url": "image.url"
+            }
           ]
         }
       ]
