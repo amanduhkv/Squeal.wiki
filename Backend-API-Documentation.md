@@ -158,7 +158,7 @@ user's information.
     ```json
     {
       "errors": [
-        "username : Username is already in use."
+        "email : Email address is already in use."
       ]
     }
     ```
@@ -525,7 +525,7 @@ Create and return a new image for a business specified by its id.
       "id": 1,
       "url": "image.url",
       "review_id": null,
-      "business_id: 1
+      "business_id": 1
     }
     ```
 - Error Response: Couldn't find a Business with the Specified id
