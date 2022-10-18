@@ -853,7 +853,7 @@ Create and return a new review for a Business specified by id.
 
     ```json
     {
-      "review": "I loved the vibe~",
+      "review_body": "I loved the vibe~",
       "rating": 5,
     }
     ```
