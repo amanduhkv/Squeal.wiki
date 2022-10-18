@@ -151,31 +151,27 @@ user's information.
     }
     ```
 * Error response: User already exists with the specified email
-  * Status Code: 403
+  * Status Code: 401
   * Headers:
     * Content-Type: application/json
   * Body:
     ```json
     {
-      "message": "User already exists",
-      "status_code": 403,
-      "errors": {
-        "email": "User with that email already exists"
-      }
+      "errors": [
+        "username : Username is already in use."
+      ]
     }
     ```
 * Error response: User already exists with the specified username
-  * Status Code: 403
+  * Status Code: 401
   * Headers:
     * Content-Type: application/json
   * Body:
     ```json
     {
-      "message": "User already exists",
-      "status_code": 403,
-      "errors": {
-        "username": "User with that username already exists"
-      }
+      "errors": [
+        "username : Username is already in use."
+      ]
     }
     ```
 * Error response: Body validation errors
