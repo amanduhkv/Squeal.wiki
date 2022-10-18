@@ -4,7 +4,11 @@ store = {
   businesses: {
     allBusinesses: {
       [businessId]: {
-        businessData
+        businessData,
+        BusinessImages: [imagesData],
+        Review: {
+          reviewData
+        }
       }
     },
     singleBusiness: {
