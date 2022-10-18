@@ -185,8 +185,8 @@ user's information.
       "status_code": 400,
       "errors": {
         "email": "Invalid email",
-        "first_name": "First Name is required",
-        "last_name": "Last Name is required"
+        "first_name": "First name is required",
+        "last_name": "Last name is required"
       }
     }
     ```
