@@ -222,6 +222,8 @@ Returns all of the current businesses.
           "lng": 117.9190,
           "price_range": "$$",
           "phone_number": "123-456-7890",
+          "start_time": "0900",
+          "end_time": "2000",
           "avg_rating": 4.5,
           "types": [
             {
@@ -277,6 +279,8 @@ Returns all of the businesses created by the current user.
           "lng": 117.9190,
           "price_range": "$$",
           "phone_number": "123-456-7890",
+          "start_time": "0900",
+          "end_time": "2000",
           "avg_rating": 4.5,
           "types": [
             {
@@ -338,6 +342,8 @@ Returns the details of a business specified by its id.
     "lng": 117.9190,
     "price_range": "$$",
     "phone_number": "123-456-7890",
+    "start_time": "0900",
+    "end_time": "2000",
     "avg_rating": 4.5,
     "types": [
       {
@@ -412,6 +418,8 @@ Creates and returns a new business.
       "lng": 117.9190,
       "price_range": "$$",
       "phone_number": "123-456-7890",
+      "start_time": "0900",
+      "end_time": "2000",
       "types": [
         {
           "id": 1,
@@ -453,6 +461,8 @@ Creates and returns a new business.
       "zipcode": "98675",
       "price_range": "$$",
       "phone_number": "123-456-7890",
+      "start_time": "0900",
+      "end_time": "2000",
       "types": [
         {
           "id": 1,
@@ -493,8 +503,13 @@ Creates and returns a new business.
          "state": "State is required.",
          "country": "Country is required.",
          "zipcode": "Zip code is required.",
+         "lat": "Latitude is required.",
+         "lng": "Longitude code is required.",
+         "lat": "Latitude must be between -90 and 90.",
+         "lng": "Longitude must be between -180 and 180.",
          "price_range": "Price range is required.",
-         "phone_number": "Business phone number is required."
+         "start_time": "Business start time is required.",
+         "end_time": "Business end time is required.",
        }
     }
     ```
@@ -602,6 +617,8 @@ Updates and returns an existing business.
       "zipcode": "98675",
       "price_range": "$$",
       "phone_number": "123-456-7890",
+      "start_time": "0900",
+      "end_time": "2000",
       "types": [
         {
           "id": 1,
@@ -633,8 +650,8 @@ Updates and returns an existing business.
   - Body:
     ```json
     {
-      "message" : "Validation Error",
-      "status_code": 400,
+      "message": "Validation Error",
+      "staus_code": 400,
       "errors": {
          "name": "Name of business is required.",
          "address": "Address is required.",
@@ -642,8 +659,14 @@ Updates and returns an existing business.
          "state": "State is required.",
          "country": "Country is required.",
          "zipcode": "Zip code is required.",
+         "lat": "Latitude is required.",
+         "lng": "Longitude code is required.",
+         "lat": "Latitude must be between -90 and 90.",
+         "lng": "Longitude must be between -180 and 180.",
          "price_range": "Price range is required.",
-         "phone_number": "Business phone number is required."
+         "start_time": "Business start time is required.",
+         "end_time": "Business end time is required.",
+       }
     }
     ```
 - Error Response: Couldn't find a Business with the Specified id
@@ -739,6 +762,8 @@ Returns all the reviews written by the current user.
             "name": "The JAMB",
             "price_range": "$$",
             "phone_number": "123-456-7890",
+            "start_time": "0900",
+            "end_time": "2000",
             "avg_rating": 4.5,
             "preview_image": "image.url",
             "types": [
