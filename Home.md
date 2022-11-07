@@ -11,3 +11,6 @@
 
 ## [Redux Store Shape](https://github.com/amanduhkv/Squeal/wiki/Redux-Store-Shape)
   Pseudo code for the Redux store state.
+
+## [User Stories](https://github.com/amanduhkv/Squeal/wiki/User-Stories)
+  User stories.
